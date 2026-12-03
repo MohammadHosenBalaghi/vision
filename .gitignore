@@ -17,8 +17,9 @@ venv/
 *.cache/
 *.egg-info/
 
-# فایل تست یا آزمایشی
-test*
+# Local scratch files
+/test.py
+/test.ipynb
 
 # تنظیمات IDEها (اختیاری)
 .vscode/

@@ -1,5 +1,5 @@
-# Experiment outputs
+# Results and reproducibility
 
-This directory documents outputs without bundling datasets, checkpoints or per-run artifacts. The existing training code uses the output path configured by `dir_history_model` in [`Config.py`](../vision_project/vision/Config.py); this documentation folder does not redirect training output.
+The current entry point writes `metrics.json` and `best.pt` to the specified output directory. The report records model run arguments, device, PyTorch version, image counts, COCO category IDs, and per-epoch metrics. Checkpoints are selected by validation micro-F1 at a fixed sigmoid threshold of 0.5.
 
-Use [`show_results.py`](../vision_project/vision/show_results.py) to inspect how past CSV files are summarized and plotted. When sharing a reviewed result, record the experiment, data split, label mapping, metric definition and commit used. Avoid publishing scores without that context.
+Generated outputs and datasets are not included. For a portfolio result, report the commit, dataset split, class mapping, seed, and selected epoch. A `--limit` run is a smoke test, not a score on the full dataset. Legacy scripts and notebooks use their own metrics and output locations.
