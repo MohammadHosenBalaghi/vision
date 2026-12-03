@@ -44,3 +44,7 @@ __*/
 
 # skrept files
 gitpush.sh
+
+# Local experiment artifacts; keep the results guide versioned
+/results/*
+!/results/README.md
